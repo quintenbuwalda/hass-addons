@@ -1,5 +1,5 @@
 name: Audiobookshelf Server
-version: "2.37.2"
+version: "2.38.0"
 slug: audiobookshelfserver
 description: Self-hosted audiobook & podcast server
 arch:
