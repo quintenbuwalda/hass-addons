@@ -8,7 +8,7 @@ ARG BUILD_ARCH
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 # Set Pocket ID version
-ARG POCKET_ID_VERSION="v3.1.0"
+ARG POCKET_ID_VERSION="v3.2.0"
 
 # Install Pocket ID
 RUN \
